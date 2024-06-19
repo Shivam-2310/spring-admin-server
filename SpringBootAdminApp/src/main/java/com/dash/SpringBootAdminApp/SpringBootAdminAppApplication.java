@@ -8,6 +8,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication
 public class SpringBootAdminAppApplication {
 
+
 	public static void main(String[] args) {
 		SpringApplication.run(SpringBootAdminAppApplication.class, args);
 	}
